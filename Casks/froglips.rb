@@ -1,6 +1,6 @@
 cask "froglips" do
-  version "0.14.42"
-  sha256 "03e910f6289aaf78ae7ba88f370e29dd399c967e5a7f35802b0a021d24186d82"
+  version "0.14.43"
+  sha256 "44b5ac0352f7a3f7fbc5d4d468ffe517683263b4bbbe0e442ea6a398b122de16"
 
   url "https://github.com/Jeritano/FrogLips/releases/download/v#{version}/Froglips_#{version}_aarch64.dmg"
   name "Froglips"
